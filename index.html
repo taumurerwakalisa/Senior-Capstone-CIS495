@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Burnout and resilience study</title>
+<meta name="claude:search" content="Results site for a student survey on academic burnout, resilience and the intention to persist in a course. Readers see the research questions and hypothesis, move a burnout slider along a regression chart, compare expected and found patterns, and read an explanation under each chart, then recommendations and limits. Bold red matchstick artwork with flat colour bands. A research results microsite or data story.">
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wght@700;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Matchbox: striking red, paper white, char black, flame yellow */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170f0d);--ink:light-dark(#1d1412,#f7ece6);--soft:light-dark(#5d4c47,#c9b4ab);--red:light-dark(#c62f1b,#a32413);--mark:light-dark(#c62f1b,#ff7a5e);--pale:light-dark(#ffe9c2,#2b1c16);--line:light-dark(#dccfc9,#4a3832);--yel:#ffc83d;--char:light-dark(#1d1412,#0d0807)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Anybody,Impact,sans-serif;font-weight:800;line-height:1.06;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5.2vw,52px)}h2{font-size:clamp(26px,3.6vw,38px)}
+h3{font-size:18px;margin:0 0 6px}p{margin:12px 0;max-width:66ch}a{color:inherit;text-underline-offset:3px}small{font-size:14px;color:var(--soft);display:block;max-width:75ch}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.in{max-width:1160px;margin:auto}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(24px,4vw,56px)}
+svg{display:block;width:100%}svg text{font:500 14px Figtree,sans-serif;fill:var(--ink)}
+.pale{background:var(--pale)}.row{margin:14px 0}.row span{display:flex;justify-content:space-between;gap:14px;line-height:1.35}.row b{white-space:nowrap}.row i{display:block;height:14px;background:var(--mark);margin-top:5px}.row.k i{background:var(--soft)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.ex{border-top:3px solid var(--ink);margin-top:26px;padding-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:6px 40px}.ex p{margin:0 0 10px;font-size:16px}.ex b{display:block}
+h2+p{margin-top:14px}
+</style></head><body>
+<style>
+.hero{background:var(--red);color:#fff;padding-bottom:0}.hero nav{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:clamp(24px,4vw,48px)}.hero nav a{padding:10px 0;text-decoration:none;font-weight:500}.hero nav a:hover{text-decoration:underline}
+.hero p{font-size:19px}.paper{display:inline-block;margin-top:8px;padding:12px 20px;background:#fff;color:#1d1412;font-weight:700;text-decoration:none}.paper:hover{background:var(--yel)}.hero svg{margin-top:20px}
+</style>
+
+<header class="band hero"><div class="in">
+<nav aria-label="Sections"><a href="#why">Why it matters</a><a href="#who">Who took part</a><a href="#rq1">Question 1</a><a href="#rq2">Question 2</a><a href="#more">More patterns</a><a href="#help">Implications</a><a href="#method">Method and limits</a></nav>
+<h1>Does resilience buffer the effect of academic burnout?</h1>
+<p>A difficult course can leave students worn out, dreading the next day of work, and with little energy left for family and friends. This study asked whether resilience helps explain why some students still plan to persist in a course that is proving to be difficult.</p>
+<a class="paper" href="paper.pdf">Read the full paper (PDF)</a>
+<svg id="match" viewBox="0 0 1160 360" preserveAspectRatio="xMidYMax meet" role="img" aria-label="A row of matches, from unlit to burned down"></svg>
+</div></header>
+
+<style>.ans{background:var(--char);color:#fff}.ans strong{font:800 clamp(38px,5.6vw,60px)/1.05 Anybody,Impact,sans-serif;color:var(--yel);display:block;margin-bottom:10px}.ans small{color:#e0cfc7}</style>
+<section class="band ans"><div class="in two">
+<div><strong>Inconclusive</strong><h3>RQ1: Does resilience change the link between burnout and persistence intention?</h3><p>There was no clear evidence that general or academic resilience buffered the effect of burnout. The sample was too small to say that buffering does not exist.</p><small>Interaction p = .68 (general) and p = .97 (academic), n = 17</small></div>
+<div><strong>r = .68</strong><h3>RQ2: How are general resilience and academic resilience related?</h3><p>They were strongly related, but they are not the same thing. Less than half of their variation was shared.</p><small>95% CI [.37, .86], p &lt; .001, n = 22</small></div>
+</div></section>
+
+<style>dl{margin:0}dt{font-weight:700;margin-top:14px}dt:first-child{margin-top:0}dd{margin:2px 0 0;max-width:60ch}.hyp{background:var(--red);color:#fff;padding:clamp(20px,3vw,34px);margin-top:34px}.hyp p{font-size:19px;max-width:75ch;margin:8px 0}</style>
+<section class="band" id="why"><div class="in">
+<h2>When a course gets difficult, students respond in different ways</h2>
+<div class="two" style="margin-top:18px"><div><p>College demands a lot from students, and for some the pressure turns into burnout. It can look like feeling worn out after working on a course, waking up exhausted at the thought of another day of it, and having little energy left for family and friends. Burnout can lead students to give up or try less. But not all students respond the same way when they face setbacks in a course while burned out.</p><p>Most earlier studies looked at dropping out of school, and they disagree on whether resilience helps. This study focuses on a single course. Blanco et al. (2025) found that resilience weakened the effect of academic <em>stress</em> among students in Spain. Emerson et al. (2022) studied <em>burnout</em> among business students in the United States and found no buffering.</p></div>
+<dl><dt>Academic burnout</dt><dd>The lasting physical and mental exhaustion that a student connects to their studies.</dd><dt>General resilience</dt><dd>The ability to recover from stress in any part of life.</dd><dt>Academic resilience</dt><dd>The ability to overcome setbacks in school.</dd><dt>Persistence intention</dt><dd>How likely a student is to keep going in a course in which they are facing difficulties, and in the subject it belongs to.</dd></dl></div>
+<div class="hyp"><h3>Hypothesis (H1)</h3><p>As burnout increases, persistence intention will drop less for students with high resilience than for students with low resilience. I expected this for both general resilience (H1a) and academic resilience (H1b).</p></div>
+</div></section>
+
+<style>.flow .row i{height:26px}.flow .row{margin:10px 0}.scale{margin:22px 0}.scale span{display:flex;justify-content:space-between;gap:12px;line-height:1.3}.scale div{position:relative;height:30px;margin-top:6px;background:linear-gradient(var(--line),var(--line)) center/100% 4px no-repeat}.scale div u{position:absolute;top:2px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--mark)}.scale em{font-style:normal;font-size:14px;color:var(--soft);display:flex;justify-content:space-between}</style>
+<section class="band pale" id="who"><div class="in">
+<h2>22 responses were kept, and 17 could test the hypothesis</h2>
+<div class="two" style="margin-top:20px"><div class="flow"><h3>From opening the survey to the analysis</h3><div id="flow"></div></div><div><h3>Average score on each scale (n = 22)</h3><div id="scales"></div></div></div>
+<div class="ex"><p><b>What this shows</b>The bars follow students from opening the survey to being counted. The dots show where the average student fell on each scale.</p><p><b>What it tells us</b>Of the 22 responses, five came from the first round and 17 from the second. All 22 were used to compare the two kinds of resilience. Only the 17 were used to test H1, because it depends on the corrected persistence items. On average, students reported a middle level of course burnout and strong intentions to persist.</p><p><b>Be careful</b>Persistence scores were already high, so there was limited room to see differences between students on that scale.</p></div>
+</div></section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.tabs button{font:700 16px Figtree,sans-serif;min-height:44px;padding:8px 18px;border:2px solid var(--ink);background:none;color:var(--ink);cursor:pointer}.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#lines{height:350px}input[type=range]{width:100%;height:44px;accent-color:var(--mark);margin:0}.read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:8px}.read b{display:block;font:800 clamp(28px,5vw,44px)/1.1 Anybody,Impact,sans-serif}.read span{font-size:15px;line-height:1.3;display:block}
+#want,#got{height:230px}</style>
+
+<section class="band" id="rq1"><div class="in">
+<h2>Expected: burnout hurts resilient students less. Found: no clear difference.</h2>
+<div class="two" style="margin-top:22px"><div><h3>What H1 would look like</h3><svg id="want" role="img" aria-label="Illustration: the low resilience line falls steeply and the high resilience line stays nearly flat"></svg><small>An illustration of the hypothesis, not real data</small></div><div><h3>What the survey found, general resilience</h3><svg id="got" role="img" aria-label="Survey estimate: low and high resilience lines fall at similar rates"></svg><small>Model estimates, second round, n = 17</small></div></div>
+<div class="ex"><p><b>What this shows</b>Each line is how strongly students plan to keep going as burnout rises. Dashed is low resilience, and solid is high resilience.</p><p><b>What it tells us</b>If resilience were a buffer, the solid line would stay nearly flat while the dashed line dropped. In the survey, both lines dropped, so H1 was not supported.</p><p><b>Be careful</b>The solid line is slightly flatter, which is the direction H1a predicted. The difference was not statistically significant, so it cannot be counted as a finding.</p></div>
+<h2 style="margin-top:64px" id="try">Move the slider to explore the model</h2>
+<div class="tabs" role="group" aria-label="Kind of resilience"><button id="g" aria-pressed="true">General resilience</button><button id="a" aria-pressed="false">Academic resilience</button></div>
+<small>Predicted persistence intention, from 1 to 5</small><svg id="lines" role="img" aria-label="Predicted persistence intention by burnout for low, average and high resilience"></svg>
+<label for="b"><b>Course burnout: <span id="bv">50</span> out of 100</b></label><input id="b" type="range" min="8" max="96" value="50">
+<div class="read" id="read"></div>
+<div class="ex"><p><b>What this shows</b>The predicted persistence intention, from 1 to 5, for students with low, average and high resilience at the burnout level you choose.</p><p><b>What it tells us</b><span id="say"></span></p><p><b>Be careful</b>These are group estimates from 17 students, with wide uncertainty. They cannot predict what any one person will do.</p></div>
+</div></section>
+
+<style>.ci{position:relative;height:56px;margin:8px 0 22px}.ci::before{content:"";position:absolute;inset:0 auto 0 50%;border-left:2px dashed var(--ink)}.ci i{position:absolute;top:22px;height:12px;background:var(--mark)}.ci u{position:absolute;top:15px;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--ink)}.ends{display:flex;justify-content:space-between;gap:20px;font-size:15px;line-height:1.3}.ends span:last-child{text-align:right}</style>
+
+<section class="band pale"><div class="in">
+<h2>Inconclusive is not the same as "resilience makes no difference"</h2>
+<div class="two" style="margin-top:22px"><div><h3>General resilience (H1a)</h3><div class="ci" role="img" aria-label="Estimate 0.05, 95 percent interval minus 0.20 to 0.30"><i style="left:21.4%;width:71.5%"></i><u style="left:57.1%"></u></div></div><div><h3>Academic resilience (H1b)</h3><div class="ci" role="img" aria-label="Estimate minus 0.004, 95 percent interval minus 0.27 to 0.27"><i style="left:11.4%;width:77.2%"></i><u style="left:49.4%"></u></div></div></div>
+<div class="ends"><span>Left of the dashed line: burnout hurts resilient students more</span><span>Right of the dashed line: resilience buffers burnout</span></div>
+<div class="ex"><p><b>What this shows</b>The circle is the estimated buffering effect. The bar is its 95% confidence interval, the range of effects that fit the data reasonably well.</p><p><b>What it tells us</b>Both bars cross the dashed line, so no effect is possible. They also stretch far to each side, so a real buffering effect is possible too.</p><p><b>Be careful</b>A short bar sitting on the line would suggest that resilience does not matter. These long bars mean the sample was too small to answer.</p></div>
+</div></section>
+
+<style>.dots{margin-top:20px}.dr{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:4px 20px;align-items:center;margin:14px 0;line-height:1.3}.dr div{position:relative;height:30px;background:linear-gradient(var(--line),var(--line)) center/100% 2px no-repeat}.dr i{position:absolute;top:11px;height:8px;background:var(--mark);opacity:.45}.dr u{position:absolute;top:3px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--mark)}.dr.o u{background:var(--ink)}.ax{display:flex;justify-content:space-between;font-size:14px;color:var(--soft)}.ax2{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:20px}@media(max-width:600px){.dr,.ax2{grid-template-columns:minmax(0,1fr)}.ax2>span:first-child{display:none}}</style>
+<section class="band"><div class="in">
+<h2>More burnout went with weaker plans to continue, as in earlier research</h2>
+<div class="dots" id="lit1"></div>
+<div class="ex"><p><b>What this shows</b>Each circle is a correlation, from 0 (no link) to 1 (a perfect link), and the bar is its 95% confidence interval. The circle without a bar is an earlier review of 31 studies by Madigan and Glandorf (2026).</p><p><b>What it tells us</b>Students with more burnout tended to report weaker intentions to persist. The size of the link is close to earlier research.</p><p><b>Be careful</b>The link was not statistically significant in the main sample (p = .083). It was with both rounds combined (p = .011), but that mixes two sets of answer choices. Neither result shows that burnout causes students to give up.</p></div>
+<small>This study measured the intention to continue in a course, so its correlations are negative (−.43 and −.53). The review measured the intention to drop out of school (.46). These are different decisions. Only the size is shown here.</small>
+</div></section>
+
+<style>#trend{height:340px}</style>
+<section class="band pale" id="rq2"><div class="in">
+<h2>General and academic resilience were strongly related, but not the same</h2>
+<div class="two" style="margin-top:22px"><div><h3>The trend across all 22 students</h3><svg id="trend" role="img" aria-label="Academic resilience rises with general resilience, with a band of uncertainty"></svg></div><div><h3>How much the two scales share</h3><svg id="venn" viewBox="0 0 440 270" role="img" aria-label="Two overlapping circles: 47 percent shared, 53 percent not shared"><circle cx="165" cy="130" r="115" fill="var(--mark)" opacity=".8"/><circle cx="275" cy="130" r="115" fill="var(--yel)" opacity=".75"/><text x="102" y="126" text-anchor="middle" style="fill:#fff;font-weight:700">General</text><text x="102" y="145" text-anchor="middle" style="fill:#fff;font-weight:700">only</text><text x="338" y="126" text-anchor="middle" style="fill:#1d1412;font-weight:700">Academic</text><text x="338" y="145" text-anchor="middle" style="fill:#1d1412;font-weight:700">only</text><text x="220" y="130" text-anchor="middle" style="fill:#1d1412;font:800 34px Anybody,Impact,sans-serif">47%</text><text x="220" y="152" text-anchor="middle" style="fill:#1d1412;font-weight:700">shared</text><text x="220" y="266" text-anchor="middle">53% of the variation was not shared</text></svg></div></div>
+<h3 style="margin-top:34px">Compared with the second round alone and with earlier research</h3><div class="dots" id="lit2"></div>
+<div class="ex"><p><b>What this shows</b>The line is the trend between the two scales, and the shaded band is its 95% confidence range. The circles show shared variation (r² = .47) and are not drawn to exact scale. The circle without a bar is a study of 1,542 students in China by Tan et al. (2024).</p><p><b>What it tells us</b>Students who bounce back in life also tended to handle academic setbacks well. But a student could score high on one kind of resilience and noticeably lower on the other.</p><p><b>Be careful</b>With only 22 students, the true relationship could be moderate or very strong. It did not depend on any one student: leaving each one out in turn kept it between .61 and .74.</p></div>
+</div></section>
+
+<section class="band" id="more"><div class="in">
+<h2>Setbacks would hurt, and students would keep working</h2>
+<p>The charts in this section are exploratory. They describe patterns that the research questions did not ask about.</p>
+<div class="two"><div><h3>Most resilient answers</h3><div id="hi"></div></div><div><h3>Least resilient answers</h3><div id="lo"></div></div></div>
+<div class="ex"><p><b>What this shows</b>Students imagined receiving a failing mark and rated 30 reactions. Scores run from 1 to 5, where 5 is always the most resilient answer.</p><p><b>What it tells us</b>Students were most resilient in what they would do, such as working harder and continuing to try. They were least resilient in how they would feel.</p><p><b>Be careful</b>Negative statements were reversed, so a low score means students agreed with them. These are imagined reactions, not real behavior.</p></div>
+<h2 style="margin-top:64px">The work wore students out more than the people did</h2>
+<div class="two" style="margin-top:18px"><div><h3>Average burnout by source</h3><div id="ty"></div></div><div><h3>Strongest signs of course burnout</h3><div id="sy"></div></div></div>
+<div class="ex"><p><b>What this shows</b>Average burnout scores from 0 to 100. Higher means more burnout.</p><p><b>What it tells us</b>General tiredness and the course itself scored highest. Working with professors and classmates scored lower.</p><p><b>Be careful</b>Each source used different questions, and students varied a lot, especially on burnout tied to professors.</p></div>
+<h2 style="margin-top:64px">Most planned to finish the course. Fewer planned to stay in the subject.</h2>
+<div id="pi" style="max-width:760px"></div>
+<div class="ex"><p><b>What this shows</b>How many of the 22 students scored 4 or 5 out of 5 on each persistence question.</p><p><b>What it tells us</b>Finishing a course and continuing in its subject are different decisions. Most students planned to finish what they had started.</p><p><b>Be careful</b>Many seniors may not take another course simply because they are graduating. The answer choices also changed between rounds.</p></div>
+</div></section>
+
+<style>.way{background:var(--char);color:#fff}.way svg text{fill:#fff;font-weight:700;font-size:16px}.way .two{margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.way p{font-size:16px}</style>
+<section class="band way"><div class="in">
+<h2>A one-time survey cannot show which came first</h2>
+<p style="font-size:17px">Resilience and burnout were measured at the same moment, so at least three explanations are possible. Telling them apart would require following the same students over a semester.</p>
+<div class="two" id="ways"></div>
+</div></section>
+
+<style>.help{background:var(--red);color:#fff}.help .two{margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}.help h3{font-size:22px;line-height:1.2}</style>
+<section class="band help" id="help"><div class="in">
+<h2>What this means for student support offices</h2>
+<div class="two"><div><h3>Pay attention to burnout directly</h3><p>Nothing here suggests that resilient students can be assumed to be safe from it.</p></div><div><h3>Do not use one kind of resilience to stand in for the other</h3><p>A student who copes well in general may still struggle with academic setbacks, so it helps to ask about both.</p></div><div><h3>Test resilience programs before expanding them</h3><p>A small pilot, such as peer mentoring, that measures burnout before and after would give better evidence.</p></div></div>
+<p>If you are struggling right now, you can call or text <b>988</b> at any time in the United States.</p>
+</div></section>
+
+<section class="band" id="method"><div class="in"><div class="two">
+<div><h2>Method</h2><p>Davidson College students aged 18 or older took a one-time survey in Qualtrics. The study was reviewed and approved by the Davidson College Institutional Review Board.</p><p>The survey used the Brief Resilience Scale, the Academic Resilience Scale (ARS-30), the studies-related items of the Copenhagen Burnout Inventory, and four persistence items adapted from published research.</p><p>It ran in two rounds, because three persistence items used the wrong answer choices at first. All other questions stayed the same.</p><p>The analysis was done in Python. I used Claude (Anthropic, 2026), a generative AI tool, to help develop the Python notebook, to draft and edit parts of the text, and to build this website.</p></div>
+<div><h2>Limits and next steps</h2><p>The sample was small, voluntary, from one college, and mostly seniors, so it does not represent all Davidson students.</p><p>The survey measured what students intend to do, not what they later did, and it cannot show that burnout causes lower persistence intention.</p><p>Future work could survey a larger group, follow students across a semester, and compare their intentions with whether they finish the course.</p><p>Responses were confidential. Only group results appear on this site.</p></div></div>
+<h3 style="margin-top:34px">Key sources</h3>
+<p style="max-width:none"><a href="https://doi.org/10.5093/psed2025a13">Blanco et al. (2025)</a>, <a href="https://doi.org/10.1590/S0102-79722013000100010">Campos et al. (2013)</a>, <a href="https://doi.org/10.3389/fpsyg.2016.01787">Cassidy (2016)</a>, <a href="https://doi.org/10.1007/s11162-022-09704-9">Emerson et al. (2022)</a>, <a href="https://doi.org/10.1145/3545945.3569875">Harred et al. (2023)</a>, <a href="https://doi.org/10.1007/s11162-007-9052-9">Hausmann et al. (2007)</a>, <a href="https://doi.org/10.1080/02678370500297720">Kristensen et al. (2005)</a>, <a href="https://doi.org/10.1007/s10648-026-10191-y">Madigan and Glandorf (2026)</a>, <a href="https://doi.org/10.1080/10705500802222972">Smith et al. (2008)</a>, <a href="https://doi.org/10.3389/fpsyg.2024.1276618">Tan et al. (2024)</a></p>
+</div></section>
+<!-- Add your name to the line below -->
+<footer class="band ans" style="padding-block:28px"><div class="in">Senior capstone in data science, Davidson College, December 2026. <a href="paper.pdf">Read the full paper (PDF)</a></div></footer>
+<script>{
+const $=i=>document.getElementById(i);
+// matches
+const burn=[0,.12,.3,.5,.72,.92];
+$('match').innerHTML=`<ellipse cx="610" cy="352" rx="560" ry="16" fill="#000" opacity=".18"/>`+burn.map((b,i)=>{const x=110+i*190,top=70,h=285,c=top+h*b,bend=b*46;
+const wood=`<path d="M${x-13} 360V${c}h26V360z" fill="#f3d19a"/><path d="M${x+4} 360V${c}h9V360z" fill="#d9a862"/>`;
+const ch=b?`<path d="M${x-13} ${c+26}C${x-14} ${c-20} ${x-10+bend*.4} ${top+30+b*120} ${x-8+bend} ${top+14+b*95}q10-10 18 2C${x+14+bend*.5} ${top+46+b*120} ${x+14} ${c-10} ${x+13} ${c+18}q-12 12-26 8z" fill="#1d1412"/>`:'';
+const hy=top+b*95,hx=x+bend;const head=b?`<ellipse cx="${hx}" cy="${hy+8}" rx="17" ry="22" fill="#1d1412"/>`:`<path d="M${x-19} ${top+14}q0-40 19-40t19 40q0 26-19 26t-19-26z" fill="#1d1412"/><path d="M${x-9} ${top-4}q4-14 12-12" stroke="#fff" stroke-width="4" fill="none" opacity=".5" stroke-linecap="round"/>`;
+const s=[0,1,1.15,.95,.6,0][i];const fl=s?`<g transform="translate(${hx} ${hy+18}) scale(${s})"><path d="M0 0C-44-8-40-56-10-82-12-60 4-58 4-100 40-66 46-10 0 0z" fill="#ffc83d"/><path d="M0-4C-20-10-18-34-2-50 0-38 8-36 10-52 24-30 20-6 0-4z" fill="#fff6d6"/></g>`:(b?`<path d="M${hx} ${hy-16}c-16-24 18-34 2-62" stroke="#fff" stroke-width="5" fill="none" opacity=".45" stroke-linecap="round"/>`:'');
+return wood+ch+head+fl}).join('');
+const fit=()=>$('match').setAttribute('viewBox',innerWidth<640?'235 0 700 360':'60 0 1070 360');fit();addEventListener('resize',fit);
+// model
+const M={g:{k:[4.1771,-.1512,-.1053,.0499],sd:.764},a:{k:[4.1724,-.1741,-.0526,-.0042],sd:1.2528}},mean=52.94;let cur='g';
+const f=(b,z)=>{const{k,sd}=M[cur],x=(b-mean)/10,m=z*sd;return k[0]+k[1]*x+k[2]*m+k[3]*x*m};
+const L=[[-1,'Low','var(--mark)','8 6'],[0,'Average','var(--soft)',''],[1,'High','var(--ink)','']];
+function draw(){const s=$('lines'),W=s.clientWidth||600,H=350,l=34,r=16,t=14,bt=44,X=b=>l+(b/100)*(W-l-r),Y=v=>t+(5.3-v)/4.3*(H-t-bt),b=+$('b').value;s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+let o='';for(let v=1;v<=5;v++)o+=`<path d="M${l} ${Y(v)}H${W-r}" stroke="var(--line)"/><text x="4" y="${Y(v)+5}">${v}</text>`;
+for(const v of[0,25,50,75,100])o+=`<text x="${X(v)}" y="${H-22}" text-anchor="middle">${v}</text>`;
+o+=`<text x="${(l+W-r)/2}" y="${H-3}" text-anchor="middle">Course burnout</text>`;
+o+=`<path d="M${X(b)} ${t}V${Y(1)}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="3 4"/>`;
+for(const[z,n,c,d]of L)o+=`<path d="M${X(7.1)} ${Y(f(7.1,z))}L${X(96.4)} ${Y(f(96.4,z))}" stroke="${c}" stroke-width="4" stroke-dasharray="${d}" fill="none"/><circle cx="${X(b)}" cy="${Y(f(b,z))}" r="7" fill="${c}" stroke="var(--bg)" stroke-width="2"/>`;
+s.innerHTML=o;$('bv').textContent=b;$('say').textContent=cur=='g'?'From a burnout score of 20 to 80, predicted intention drops by about 1.1 points with low resilience and 0.7 with high resilience. That difference was not statistically significant.':'From a burnout score of 20 to 80, predicted intention drops by about 1.0 point with low resilience and 1.1 with high resilience. The two drops are almost the same.';$('read').innerHTML=L.map(([z,n,c])=>`<div><b style="color:${c}">${Math.min(5,f(b,z)).toFixed(1)}</b><span>${n} resilience${z<0?' (dashed)':''}</span></div>`).join('')}
+$('b').addEventListener('input',draw);for(const k of['g','a'])$(k).addEventListener('click',()=>{cur=k;$('g').setAttribute('aria-pressed',k=='g');$('a').setAttribute('aria-pressed',k=='a');draw()});
+const T=[[1,84.4,74,94.8],[1.48,89.1,80.7,97.5],[1.96,93.8,87.2,100.3],[2.44,98.5,93.3,103.7],[2.92,103.2,98.5,107.8],[3.39,107.9,102.6,113.1],[3.87,112.6,105.9,119.2],[4.35,117.3,108.8,125.8],[4.83,122,111.4,132.5]];
+function trend(){const s=$('trend'),W=s.clientWidth||500,H=340,l=40,r=10,X=v=>l+(v-1)/4*(W-l-r),Y=v=>12+(150-v)/90*(H-60);s.setAttribute('viewBox',`0 0 ${W} ${H}`);let o='';for(const v of[60,90,120,150])o+=`<path d="M${l} ${Y(v)}H${W-r}" stroke="var(--line)"/><text x="2" y="${Y(v)+5}">${v}</text>`;for(let v=1;v<=5;v++)o+=`<text x="${X(v)}" y="${H-24}" text-anchor="middle">${v}</text>`;
+o+=`<path d="M${T.map(p=>X(p[0])+' '+Y(p[3])).join('L')}L${[...T].reverse().map(p=>X(p[0])+' '+Y(p[2])).join('L')}z" fill="var(--yel)" opacity=".55"/><path d="M${T.map(p=>X(p[0])+' '+Y(p[1])).join('L')}" stroke="var(--mark)" stroke-width="5" fill="none"/><text x="${l+6}" y="${Y(150)+20}">Academic resilience</text><text x="${(l+W)/2}" y="${H-4}" text-anchor="middle">General resilience</text>`;s.innerHTML=o}
+function mini(id,A){const s=$(id),W=s.clientWidth||400,H=230,X=b=>30+b/100*(W-44),Y=v=>10+(5.3-v)/4.3*(H-58);s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=[1,3,5].map(v=>`<path d="M30 ${Y(v)}H${W-14}" stroke="var(--line)"/><text x="4" y="${Y(v)+5}">${v}</text>`).join('')+A.map(([a,b,c,d,t,dy])=>`<path d="M${X(8)} ${Y(a)}L${X(96)} ${Y(b)}" stroke="${c}" stroke-width="5" stroke-dasharray="${d}" fill="none"/><text x="${X(dy>0?40:40)}" y="${Y(a+(b-a)*.36)+dy}" style="font-weight:700">${t}</text>`).join('')+`<text x="${X(50)}" y="${H-8}" text-anchor="middle">Course burnout, low to high</text>`}
+const minis=()=>{mini('want',[[4.6,1.7,'var(--mark)','8 6','Low resilience',78],[4.7,4.3,'var(--ink)','','High resilience',-14]]);mini('got',[[5.12,3.42,'var(--mark)','8 6','Low resilience (dashed)',-16],[4.6,3.6,'var(--ink)','','High resilience (solid)',52]])};
+const ro=new ResizeObserver(()=>{draw();trend();minis()});ro.observe($('lines'));ro.observe($('trend'));draw();trend();minis();
+const bars=(id,d,max,c='',fmt=v=>v)=>$(id).innerHTML=d.map(([t,v])=>`<div class="row ${c}"><span>${t}<b>${fmt(v)}</b></span><i style="width:${v/max*100}%"></i></div>`).join('');
+bars('hi',[['I would work harder',4.4],['I would keep trying',4.4],['I would try to think of new solutions',4.2],['I would use the feedback to improve my work',4.2]],5,'',v=>v.toFixed(1));
+bars('lo',[['I would be very disappointed',1.5],['I would probably get annoyed',2],['I would begin to think my chances of getting the job I want were poor',2.4],['I would stop myself from panicking',2.6]],5,'k',v=>v.toFixed(1));
+bars('ty',[['General tiredness in life',58],['The course itself',57],['Working with the professor',44],['Working with classmates',33]],100);
+bars('sy',[['Worn out at the end of a day of work for the course',65],['Every hour spent on it is tiring',62],['Exhausted in the morning at the thought of it',62],['Frustrated by the course',60]],100,'k');
+bars('pi',[['Complete the course',20],['Rarely or never considered dropping it',18],['Major or minor in the subject',14],['Take another course in the subject',12]],22,'',v=>v+' of 22');
+bars('flow',[['Opened the survey',29],['Agreed to take part',28],['Answered all four scales',24],['Passed both attention checks',22],['Second round, used to test H1',17]],29);
+$('scales').innerHTML=[['General resilience',2.9,1,5,'2.90'],['Academic resilience',103,30,150,'103'],['Course burnout',57,0,100,'57'],['Persistence intention',4,1,5,'4.00']].map(([t,v,a,b,l])=>`<div class="scale"><span>${t}<b>${l}</b></span><div><u style="left:${(v-a)/(b-a)*100}%"></u></div><em><span>${a}</span><span>${b}</span></em></div>`).join('');
+const dots=(id,d)=>$(id).innerHTML=d.map(([t,v,a,b,o])=>`<div class="dr ${o?'o':''}"><span>${t} <b>${v.toFixed(2).slice(1)}</b></span><div>${a==null?'':`<i style="left:${a*100}%;width:${(b-a)*100}%"></i>`}<u style="left:${v*100}%"></u></div></div>`).join('')+'<div class="ax2"><span></span><div class="ax"><span>0, no link</span><span>1, perfect link</span></div></div>';
+dots('lit1',[['This study, second round (n = 17)',.43,0,.76],['This study, both rounds (n = 22)',.53,.14,.78],['Earlier review of 31 studies',.46,null,null,1]]);
+dots('lit2',[['This study, both rounds (n = 22)',.68,.37,.86],['This study, second round (n = 17)',.51,.04,.8],['Earlier study in China (n = 1,542)',.54,null,null,1]]);
+const bx=(x,y,t,c)=>`<rect x="${x}" y="${y}" width="118" height="46" fill="${c}"/><text x="${x+59}" y="${y+29}" text-anchor="middle" style="fill:${c=='#ffc83d'?'#1d1412':'#fff'}">${t}</text>`,ar=(a,b,c,d)=>{const n=Math.atan2(d-b,c-a),q=k=>`${c-13*Math.cos(n+k)} ${d-13*Math.sin(n+k)}`;return `<path d="M${a} ${b}L${c} ${d}M${q(.5)}L${c} ${d}L${q(-.5)}" stroke="#fff" stroke-width="3" fill="none"/>`};
+$('ways').innerHTML=[['Low resilience leads to burnout','Students with low resilience may be more likely to become burned out.',bx(0,50,'Resilience','#ffc83d')+bx(202,50,'Burnout','#c62f1b')+ar(126,73,194,73)],['Burnout wears down resilience','Burnout may reduce a student\'s resilience over time.',bx(0,50,'Resilience','#ffc83d')+bx(202,50,'Burnout','#c62f1b')+ar(194,73,126,73)],['Something else affects both','A heavy workload or little support may lower resilience and raise burnout.',bx(101,0,'Workload','#5d4c47')+bx(0,100,'Resilience','#ffc83d')+bx(202,100,'Burnout','#c62f1b')+ar(130,50,72,94)+ar(190,50,248,94)]].map(([t,p,s])=>`<div><svg viewBox="0 0 320 148" style="max-width:340px" role="img" aria-label="${t}">${s}</svg><h3 style="margin-top:14px">${t}</h3><p>${p}</p></div>`).join('');
+}</script></body></html>
